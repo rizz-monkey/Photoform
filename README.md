@@ -8,7 +8,7 @@ Every pixel of the first image is rearranged to resemble the second image. Nothi
 
 ## Try it now
 
-**[robot2006.github.io/Photoform](https://robot2006.github.io/Photoform/)** — runs entirely in your browser, no install, no upload. Your images never leave your device.
+**[rizz-monkey.github.io/Photoform](https://rizz-monkey.github.io/Photoform/)** — runs entirely in your browser, no install, no upload. Your images never leave your device.
 
 You can also just open `index.html` locally; it is a single self-contained file with no dependencies.
 
