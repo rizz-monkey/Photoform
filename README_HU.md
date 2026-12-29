@@ -8,7 +8,7 @@ Az első kép minden pixele átrendeződik, hogy a második képre hasonlítson.
 
 ## Próbáld ki most
 
-**[robot2006.github.io/Photoform](https://robot2006.github.io/Photoform/)** — teljes egészében a böngésződben fut, telepítés és feltöltés nélkül. A képeid nem hagyják el az eszközödet.
+**[rizz-monkey.github.io/Photoform](https://rizz-monkey.github.io/Photoform/)** — teljes egészében a böngésződben fut, telepítés és feltöltés nélkül. A képeid nem hagyják el az eszközödet.
 
 Az `index.html` fájlt helyben is megnyithatod; egyetlen, önálló fájl, függőségek nélkül.
 
